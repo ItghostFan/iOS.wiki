@@ -13,3 +13,9 @@
 `
 一个主要超级接近的iOS UIKit源码实现，有不清楚UIKit的具体实现，可以以参考。
 `
+
+[Building from the Command Line with Xcode FAQ](https://developer.apple.com/library/archive/technotes/tn2339/_index.html)
+
+`
+苹果官方的命令行相关的FAQ，还是比较有用的。
+`
