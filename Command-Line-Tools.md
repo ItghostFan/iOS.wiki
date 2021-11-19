@@ -11,7 +11,10 @@
 sudo xcode-select --switch /Applications/Xcode.app/
 ```
 
-2、
+2、安装Xcode的命令行工具。
+```shell
+xcode-select --install
+```
 
 ## xcrun
 ## xcodebuild
