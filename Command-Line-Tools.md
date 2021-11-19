@@ -13,9 +13,9 @@ sudo xcode-select --switch /Applications/Xcode.app/
 
 2、
 
-xcrun
-xcodebuild
-clang
-dwarfdump
-lipo
-atos
+## xcrun
+## xcodebuild
+## clang
+## dwarfdump
+## lipo
+## atos
