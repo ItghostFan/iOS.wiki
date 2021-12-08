@@ -31,3 +31,10 @@
 `
 常用的一些开源库。待整理。
 `
+
+[iOS及Mac开源项目和学习资料【超级全面】
+](https://www.kancloud.cn/digest/ios-mac-study/84557)
+
+`
+常用的一些开源库。待整理。
+`
